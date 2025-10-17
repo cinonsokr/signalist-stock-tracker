@@ -1,9 +1,7 @@
 "use client"
-<<<<<<< HEAD
-import React, { useRef, memo } from 'react';
-=======
+
 import React, {  memo } from 'react';
->>>>>>> auth-ui
+
 import useTradingViewWidget from "@/hooks/useTradingViewWidget";
 import {cn} from "@/lib/utils";
 
